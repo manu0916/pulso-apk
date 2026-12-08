@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101110">
+  <meta name="theme-color" content="#090a0d">
+  <meta name="color-scheme" content="dark">
   <meta name="description" content="Baixe o Pulso para Android e registre séries, cargas, repetições e descansos. Consulte seu histórico de musculação mesmo offline.">
   <title>Pulso — Diário de treino para Android</title>
   <link rel="icon" href="assets/marca.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/barlow-extrabold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/dm-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="estilo.css">
   <script src="movimento.js" defer></script>
 </head>
@@ -18,54 +19,63 @@
     <symbol id="serie" viewBox="0 0 24 24"><path d="M9 8h6m-6 8h6M6 5h3v14H6zM15 5h3v14h-3zM3 9v6m18-6v6"/></symbol>
     <symbol id="tempo" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M9 2h6m-3 0v4m6 1 2-2m-8 5v5l3-2"/></symbol>
     <symbol id="historico" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 1 7M3 4v6h6m3-3v6l4 2"/></symbol>
+    <symbol id="batida" viewBox="0 0 24 24"><path d="M1 12h5l3-7 4 15 3-11 2 3h5"/></symbol>
+    <symbol id="telefone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 5h4m-3 14h2"/></symbol>
+    <symbol id="offline" viewBox="0 0 24 24"><path d="m3 3 18 18M2 8a16 16 0 0 1 3-1.5M9 5.5A16 16 0 0 1 22 8M5 12a11 11 0 0 1 4.5-2M15 10a11 11 0 0 1 4 2M8.5 15.7a6 6 0 0 1 6.5-.4"/><circle cx="12" cy="19" r="1"/></symbol>
+    <symbol id="escudo" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 5-4 9-8 11-4-2-8-6-8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
   </svg>
   <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="masthead">
     <div class="wrap bar">
       <a class="brand" href="#inicio" aria-label="Pulso, início"><img src="assets/marca.svg" width="36" height="36" alt="">PULSO</a>
       <nav class="nav" aria-label="Navegação principal">
+        <a href="#inicio" aria-current="location">Visão geral</a>
         <a href="#recursos">Recursos</a>
         <a href="#instalacao">Instalação</a>
       </nav>
-      <a class="nav-download" href="Pulso.apk" download><svg class="icon" aria-hidden="true"><use href="#baixar"/></svg> Baixar APK</a>
+      <a class="nav-download" href="Pulso.apk?v=1.6" download="Pulso.apk"><svg class="icon" aria-hidden="true"><use href="#baixar"/></svg> Baixar APK</a>
     </div>
     <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
   <main id="conteudo" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <picture class="hero-photo" aria-hidden="true">
-        <source media="(max-width: 640px)" srcset="assets/treino-celular.jpg">
-        <img src="assets/treino.jpg" srcset="assets/treino-medio.jpg 1152w, assets/treino.jpg 1672w" sizes="100vw" width="1672" height="941" alt="" fetchpriority="high">
-      </picture>
-      <div class="hero-shade"></div>
-      <svg class="pulse" viewBox="0 0 800 148" fill="none" aria-hidden="true">
-        <defs><linearGradient id="pulse-ink">
-          <stop stop-color="#ff642c" stop-opacity="0"/>
-          <stop offset=".45" stop-color="#ff642c"/>
-          <stop offset="1" stop-color="#ff642c" stop-opacity=".55"/>
-        </linearGradient></defs>
-        <path d="M0 93h162l16-9 15 9h106l19-15 18 15h56l23-35 20 50 21-100 21 135 23-69 17 19h83l20-11 17 11H800" stroke="url(#pulse-ink)" stroke-width="2" vector-effect="non-scaling-stroke"/>
-      </svg>
-      <div class="wrap hero-layout">
+      <div class="hero-frame">
+       <div class="wrap hero-layout">
         <div class="hero-copy">
-          <p class="eyebrow"><span></span>Diário de musculação</p>
+          <p class="hero-kicker"><svg class="icon" aria-hidden="true"><use href="#batida"/></svg> Diário de musculação</p>
           <h1 id="hero-title">Cada série<br> <em>conta.</em></h1>
-          <p class="hero-description">Registre suas séries, controle o descanso e acompanhe suas cargas. Seu treino inteiro no Android.</p>
-          <a class="button button-primary" href="Pulso.apk" download><svg class="icon" aria-hidden="true"><use href="#baixar"/></svg> Baixar para Android</a>
-          <p class="file-meta">APK <span>·</span> Versão 1.4 <span>·</span> 2,6 MB</p>
+          <p class="hero-description">Anote suas cargas, marque o descanso e veja como seu treino evolui. Tudo no seu Android.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="Pulso.apk?v=1.6" download="Pulso.apk"><svg class="icon" aria-hidden="true"><use href="#baixar"/></svg> Baixar para Android</a>
+            <a class="explore" href="#recursos">Ver recursos <svg class="icon" aria-hidden="true"><use href="#seta"/></svg></a>
+          </div>
+          <p class="file-meta">APK <span>·</span> Versão 1.6 <span>·</span> 2,8 MB</p>
         </div>
-        <a class="explore" href="#recursos">Ver o Pulso em ação <svg class="icon" aria-hidden="true"><use href="#seta"/></svg></a>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb-layer">
+            <div class="orb">
+              <img src="assets/esfera-1254.jpg" srcset="assets/esfera-640.jpg 640w, assets/esfera-1254.jpg 1254w" sizes="(max-width: 640px) 90vw, 49vw" width="1254" height="1254" fetchpriority="high" alt="">
+              <svg class="orb-trace" viewBox="0 0 1254 1254" fill="none"><path pathLength="100" d="M236 556h235q12 0 22-10l24-27q6-6 11 13l51 196q2 8 5-5l77-417q4-21 7 2l32 262q2 12 9 0l43-81q5-11 11 0l30 58q4 9 14 9h201"/></svg>
+            </div>
+          </div>
+          <div class="hero-phone"><img src="assets/tela-registro.png" width="760" height="1388" alt=""></div>
+          <div class="sample-card">
+            <div class="sample-head"><span class="sample-icon"><svg class="icon"><use href="#serie"/></svg></span><div><small>Última série</small><strong>Supino</strong></div></div>
+            <div class="sample-stats"><span><b>10</b> reps</span><i></i><span><b>40</b> kg</span></div>
+          </div>
+        </div>
+        <a class="scroll-cue" href="#recursos"><span aria-hidden="true"><i></i></span>Role para explorar</a>
+       </div>
+       <div class="facts">
+      <ul class="wrap fact-list">
+        <li><svg class="icon" aria-hidden="true"><use href="#telefone"/></svg><span>Android 8 ou superior</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#offline"/></svg><span>Registro offline</span></li>
+        <li><svg class="icon" aria-hidden="true"><use href="#escudo"/></svg><span>Histórico no aparelho</span></li>
+      </ul>
+       </div>
       </div>
     </section>
-
-    <div class="facts">
-      <ul class="wrap fact-list">
-        <li>Android <strong>8 ou superior</strong></li>
-        <li>Registro <strong>offline</strong></li>
-        <li>Histórico <strong>no aparelho</strong></li>
-      </ul>
-    </div>
 
     <section class="resources" id="recursos" aria-labelledby="resources-title">
       <div class="wrap">
@@ -129,8 +139,8 @@
         <div class="install-copy" data-scroll-reveal>
           <p class="eyebrow"><span></span>Instalação no Android</p>
           <h2 id="install-title">Leve o Pulso<br><em>pro treino.</em></h2>
-          <a class="button button-dark" href="Pulso.apk" download><svg class="icon" aria-hidden="true"><use href="#baixar"/></svg> Baixar o APK</a>
-          <p class="file-meta">Versão 1.4 <span>·</span> 2,6 MB</p>
+          <a class="button button-dark" href="Pulso.apk?v=1.6" download="Pulso.apk"><svg class="icon" aria-hidden="true"><use href="#baixar"/></svg> Baixar o APK</a>
+          <p class="file-meta">Versão 1.6 <span>·</span> 2,8 MB</p>
         </div>
         <ol class="steps">
           <li><h3>Baixe no celular</h3><p>Salve o arquivo Pulso.apk em um aparelho com Android 8 ou superior.</p></li>
